@@ -6,6 +6,8 @@ sidebar_position: 3
 
 스마트 TV(Samsung Tizen, LG webOS)에서 Bitmovin Player로 DASH Linear 채널을 재생하면, Linear Ad Break의 시작·종료 시점(채널과 광고가 전환되는 시점)에 블랙 스크린이 나타날 수 있습니다.
 
+두 설정을 함께 적용하려면 Bitmovin Player Web 8.215.0 이상이 필요합니다.
+
 이를 막으려면 아래 두 설정을 모두 적용합니다. 기존 `tweaks`와 `options` 값은 그대로 유지합니다.
 
 1. 플레이어 설정에서 `tweaks.dash_clear_buffers_on_period_switches`를 `false`로 설정합니다.

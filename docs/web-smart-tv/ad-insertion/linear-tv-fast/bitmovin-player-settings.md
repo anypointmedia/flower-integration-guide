@@ -6,6 +6,8 @@ sidebar_position: 3
 
 When you play DASH linear channels with Bitmovin Player on Smart TVs (Samsung Tizen, LG webOS), a black screen can appear at the start and end of a linear ad break, when playback switches between the channel and the ad.
 
+Applying both settings requires Bitmovin Player Web 8.215.0 or later.
+
 To prevent it, apply both settings below. Keep your existing `tweaks` and `options` values.
 
 1. In the player configuration, set `tweaks.dash_clear_buffers_on_period_switches` to `false`.
