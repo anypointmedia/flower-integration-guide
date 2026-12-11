@@ -7,6 +7,7 @@ sidebar_label: "릴리즈 노트"
 
 | **버전** | **날짜** | **변경내용** |
 | ---| ---| --- |
+| 2.3.22 | 2026.12.11 | **New** <ol><li>스마트 TV(Samsung Tizen, LG webOS)에서 Bitmovin Player로 DASH Linear 채널을 재생할 때 Linear Ad Break 시작·종료 시점의 블랙 스크린을 막는 설정 안내 추가. [Bitmovin Player 설정](./ad-insertion/linear-tv-fast/bitmovin-player-settings) 참고</li></ol> |
 | 2.3.21 | 2026.11.26 | **BugFix** <ol><li>Linear TV HLS에서 플레이어가 라이브 시점보다 뒤처진 상태로 화질이 바뀌면 광고 브레이크 뒤 재생이 멈출 수 있던 오류 수정</li></ol> |
 | 2.3.20 | 2026.11.16 | **Feature** <ol><li>MPD의 `UTCTiming` 시각이 기기 시계와 다른 dynamic DASH 스트림에서 Bitmovin Player의 Linear TV 광고 브레이크 처리 개선</li></ol> |
 | 2.3.19 | 2026.11.11 | **Feature** <ol><li>`[AD_DURATION_SEC]` URL 매크로의 치환값을 광고 브레이크 길이를 내림한 값에서 반올림한 값으로 변경(예: 59.993초 → 60)</li><li>Bitmovin Player에서 본편 일시정지 시 `play()` 후 `pause()`를 호출하던 것을 `pause()`만 호출하도록 변경. Linear TV 프리롤로 본편이 일시정지될 때 완료되지 않은 앱의 `play()` 호출은 reject되며, 이 경우 `play()`를 다시 호출하지 않도록 주의</li></ol> **BugFix** <ol><li>VOD에서 `requestVodAd`가 `TypeError`로 실패하여 광고가 재생되지 않는 오류 수정(2.3.18에서 발생)</li><li>HLS.js를 `MediaPlayerHook`으로 연동한 경우 VOD와 Linear TV에서 광고가 재생되지 않는 오류 수정(2.3.18에서 발생, FlowerHls는 해당 없음)</li><li>VOD Post-roll 시작 시 이미 끝난 본편을 일시정지하는 오류 수정</li></ol> |
